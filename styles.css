@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light;
+  --surface: #fffdf8;
+  --text: #2c2216;
+  --muted: #6a5843;
+  --accent: #6f4520;
+  --border: #dccbb3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background: linear-gradient(180deg, #fbf8f1, #f6f0e5);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+main {
+  width: min(100% - 2rem, 44rem);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 6vw, 4rem) 0;
+}
+
+header {
+  margin-bottom: 1.75rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--text);
+}
+
+.home {
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+h1 {
+  margin: 0.35rem 0;
+  font: 700 clamp(2.35rem, 7vw, 3.65rem)/1.1 Georgia, serif;
+}
+
+header p {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+}
+
+.names {
+  display: grid;
+  gap: 0.625rem;
+}
+
+details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+summary {
+  padding: 0.875rem 1.125rem;
+  border-radius: inherit;
+  font: 700 1.25rem/1.4 Georgia, serif;
+  cursor: pointer;
+}
+
+summary::marker {
+  color: var(--accent);
+}
+
+summary:hover {
+  background: #f3ead8;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+ul {
+  margin: 0 1.125rem;
+  padding: 0.65rem 0 0.875rem 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+li + li {
+  margin-top: 0.25rem;
+}
